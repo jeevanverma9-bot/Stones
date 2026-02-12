@@ -1,22 +1,20 @@
-# Welcome to your Lovable project
+# qbitlog stones
+
+Handcrafted stone sculptures and art pieces. A beautiful showcase of geological artistry and human craftsmanship.
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This is a modern web showcase for stone art and sculptures.
 
 ## How can I edit this code?
 
-There are several ways of editing your application.
+**Development**
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
+This project uses React with TypeScript, Vite, and Tailwind CSS for a modern stone art showcase.
 
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Clone this repo and run `bun install` to get started with local development.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -30,10 +28,10 @@ git clone <YOUR_GIT_URL>
 cd <YOUR_PROJECT_NAME>
 
 # Step 3: Install the necessary dependencies.
-npm i
+bun install
 
 # Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+bun run dev
 ```
 
 **Edit a file directly in GitHub**
@@ -59,15 +57,18 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
+- Framer Motion (for animations)
+- React Router (for navigation)
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Deploy to your hosting platform of choice. This project can be deployed to:
 
-## Can I connect a custom domain to my Lovable project?
+- Vercel
+- Netlify
+- GitHub Pages
+- Any Node.js hosting platform
 
-Yes, you can!
+## Custom Domain
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Yes, you can connect a custom domain to your website. Configure your DNS settings accordingly for your chosen hosting platform.
